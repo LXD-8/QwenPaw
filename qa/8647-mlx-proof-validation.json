@@ -1,0 +1,135 @@
+{
+  "pr": 8647,
+  "date": "2026-12-26",
+  "environment": {
+    "device": "Apple M5 Max",
+    "arch": "arm64",
+    "os": "macOS 27.4",
+    "python": "3.11.16"
+  },
+  "tree": {
+    "backend_commit": "35e35100eaacb96e0869c8060b5a80f5f712b590",
+    "console_commit": "77b3ab0cc93c1180f20be5d0cf196172566ded1c",
+    "merge_base": "1810938888e16c0362632ad46ef8753db2788974",
+    "merge_clean": true,
+    "console_build_exit_code": 0
+  },
+  "engine_status": {
+    "id": "mlx",
+    "name": "MLX",
+    "installable": true,
+    "installed": true,
+    "running": true,
+    "available": true,
+    "port": 63934,
+    "model_name": "mlx-community/Qwen3-0.6B-4bit",
+    "message": null,
+    "accelerator": "metal",
+    "device_name": "Apple M5 Max",
+    "version": "0.32.2"
+  },
+  "server_start_response": {
+    "port": 63934,
+    "engine": "mlx",
+    "model_info": {
+      "source": "builtin",
+      "id": "/private/tmp/qwenpaw-mlx-proof/work/plugin-data/local-llamacpp/runtime/models/mlx-community/Qwen3-0.6B-4bit",
+      "name": "mlx-community/Qwen3-0.6B-4bit",
+      "supports_multimodal": false,
+      "supports_image": false,
+      "supports_video": false,
+      "probe_source": "probed",
+      "model_type": "chat",
+      "format": "mlx",
+      "local_path": "/private/tmp/qwenpaw-mlx-proof/work/plugin-data/local-llamacpp/runtime/models/mlx-community/Qwen3-0.6B-4bit"
+    }
+  },
+  "mlx_openai_models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "mlx-community/Qwen3-0.6B-4bit",
+        "object": "model",
+        "created": 1798291089
+      },
+      {
+        "id": "/private/tmp/qwenpaw-mlx-proof/work/plugin-data/local-llamacpp/runtime/models/mlx-community/Qwen3-0.6B-4bit",
+        "object": "model",
+        "created": 1798291089
+      }
+    ]
+  },
+  "mlx_direct_chat_completion": {
+    "id": "chatcmpl-c806bfd5-ebfc-42ab-8095-bd2d94f4c091",
+    "system_fingerprint": "0.32.2-0.33.0-macOS-27.4-arm64-arm-64bit-applegpu_g17s",
+    "object": "chat.completion",
+    "model": "mlx-community/Qwen3-0.6B-4bit",
+    "created": 1798291089,
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Hello! 🌞"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 6,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "qwenpaw_provider_test": {
+    "success": true,
+    "message": "Connection successful",
+    "status": null,
+    "http_status": null,
+    "retryable": null,
+    "checked_at": null,
+    "verification": null
+  },
+  "qwenpaw_model_test": {
+    "success": true,
+    "message": "Model connection successful",
+    "status": "available",
+    "http_status": null,
+    "retryable": false,
+    "checked_at": "2026-12-26T13:14:37.111494+00:00",
+    "verification": "live"
+  },
+  "chat_turns": [
+    {
+      "role": "user",
+      "content": "Hello! Please reply in one short sentence.",
+      "at": "2026-12-26T22:09:01+09:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! Please reply in one short sentence.",
+      "at": "2026-12-26T22:09:06+09:00",
+      "usage": {
+        "input_tokens": 14751,
+        "output_tokens": 251
+      }
+    },
+    {
+      "role": "user",
+      "content": "What is the capital of France? Answer in one short sentence.",
+      "at": "2026-12-26T22:14:58+09:00"
+    },
+    {
+      "role": "assistant",
+      "content": "France's capital is Paris.",
+      "at": "2026-12-26T22:15:01+09:00",
+      "usage": {
+        "input_tokens": 14783,
+        "output_tokens": 67
+      }
+    }
+  ]
+}
